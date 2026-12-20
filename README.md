@@ -6,7 +6,7 @@
 
 ## 🔗 Презентация и дизайн проекта
 
-- **Презентация:** [Посмотреть презентацию](ССЫЛКА_НА_ПРЕЗЕНТАЦИЮ)
+- **Презентация:** [Посмотреть презентацию](https://drive.google.com/file/d/18Mr_BsyTK7bl688uO9mS4y6wR73Hebce/view?usp=sharing)
 - **Figma:** [Посмотреть дизайн проекта](https://www.figma.com/design/himOb0g3pUiZDGo6t18uet/WeatherProject--Copy-?node-id=0-1&m=dev&t=m0OPSkBCVZuP4XtZ-1)
 
 ---
